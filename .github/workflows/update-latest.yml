@@ -2,9 +2,8 @@ name: Update Latest Tag
 
 on:
   push:
-    branches:
-      - main
-  workflow_dispatch:
+    tags:
+      - 'v*'
 
 permissions:
   contents: write
