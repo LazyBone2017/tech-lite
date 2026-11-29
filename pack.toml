@@ -1,0 +1,13 @@
+name = "tech-lite"
+author = "Jonas Schroeter"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "cc62c75206315f48862b93ca92b759bfab2a5e0e463e39d04078609284cb0140"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"
