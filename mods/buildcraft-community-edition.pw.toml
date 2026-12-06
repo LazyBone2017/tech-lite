@@ -1,0 +1,13 @@
+name = "BuildCraft Community Edition"
+filename = "BuildCraft-Community-Edition-8.0.31+1.20.1+forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z3Aj5eOl/versions/opYxxBhe/BuildCraft-Community-Edition-8.0.31%2B1.20.1%2Bforge.jar"
+hash-format = "sha512"
+hash = "87f3dd626dcdc62be119c269836254f8257f436766f5c3cf42b5d4016d47efc04b515385bbdba4bafdc9b475e71e6eba0abb385114537e97f68cd11bf1005de1"
+
+[update]
+[update.modrinth]
+mod-id = "z3Aj5eOl"
+version = "opYxxBhe"

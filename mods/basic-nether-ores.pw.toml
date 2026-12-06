@@ -1,0 +1,13 @@
+name = "Basic Nether Ores"
+filename = "BasicNetherOres-forge-1.20.1-9.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dCSG7wIX/versions/Nv7H2T0u/BasicNetherOres-forge-1.20.1-9.1.1.jar"
+hash-format = "sha512"
+hash = "81fbe8632b0ade93c7b47fa96565465014ac027f0fb737da310088a5bb00ef041cb2f4ba1570e1b85b243b3328d63da76e436be6c9a359627774cf6c0146844c"
+
+[update]
+[update.modrinth]
+mod-id = "dCSG7wIX"
+version = "Nv7H2T0u"
