@@ -1,0 +1,13 @@
+name = "Mekanism Turrets"
+filename = "mekanism_turrets-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WXVvYlIb/versions/SKTbqsFQ/mekanism_turrets-1.3.2.jar"
+hash-format = "sha512"
+hash = "8f8c879c4a34b244c465c7b52b8159821a061b0e340f6d4e5bfb8117b25376555ebb4c15de26e4694dedf0c84876a5d15f98322b1e3210bfa62a32c4442b0285"
+
+[update]
+[update.modrinth]
+mod-id = "WXVvYlIb"
+version = "SKTbqsFQ"
